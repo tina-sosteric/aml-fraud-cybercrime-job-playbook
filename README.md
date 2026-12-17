@@ -1,83 +1,115 @@
-# Breaking Into AML, CTF, Fraud & Cybercrime
+<div align="center">
 
-**The Complete Job Search Playbook** (free PDF, version 1.2)
+# Breaking into Fraud, Cybercrime & AML
 
-A free guide for people who want to get into anti-money laundering (AML), CTF, fraud, trust & safety and cybercrime work. Made by Ari.0.0.1.
+**The Complete Job Search Playbook**
 
-**Download:** `AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.2.pdf` (in this repo, and under Releases)
+Free PDF · Version 1.3 · By Ari.0.0.1
+
+[**Download the playbook (PDF)**](AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.3.pdf)
+</div>
 
 ---
 
-## Why I made this
+## Why I Made This
 
-I have skills and experience in fraud investigations (fintech environment), and a lot of people have reached out asking how to get into this field. Many more never dare to send a message. So I wrote everything down in one place, to make it a bit easier.
+I have worked in fraud and cybercrime, and many people have written to me asking how to get into this field. Many were never sure where to begin, so I put the answers in one place.
 
-I also recently became part of the cybersecurity community, where so much is open source and shared for free, and I'm very grateful for it. I love this mindset. Anyway, this is me giving back from the fraud side.
+I also recently joined the cybersecurity community. So much of it is open source and shared for free, and I am grateful for that. This playbook is my way of giving something back from the fraud side. Please share it with anyone it could help.
 
-## What's inside
+> [!IMPORTANT]
+> **All interview scenarios in this playbook are imaginary.** They are realistic but invented, and they are not connected to my previous work or to any real case, customer or employer. In your own interviews, respect any NDA you have signed, and ask the interviewer for an imaginary scenario instead of describing a real case.
 
-- ATS and CV tips, plus how to use AI to tailor your CV honestly
-- LinkedIn profile, posting and recruiter outreach
-- Visibility and referrals (a weekly routine and a 6-week timeline)
-- Target employers by sector, not only crypto
-- Job boards, hidden channels and how to check company culture
-- Recruitment and fake interview scams (please read this part)
-- Certifications, free courses, regulation basics and a glossary
-- CV bullet examples, interview questions and sample answers
-- A prompt for practice interviews with AI
-- A one-page cheat sheet at the end
+---
 
-## IMPORTANT: the scenarios are made up
+## What's Inside
 
-**All interview scenarios and sample answers in this playbook are imaginary.** They sound realistic on purpose, but they are invented. They did not happen. They are not based on real cases, real customers, real industries or my own work.
+| Part | What you get |
+| --- | --- |
+| **Job search strategy** | Getting past ATS filters, tailoring your CV honestly with and without AI, LinkedIn, and recruiter outreach with message examples |
+| **Visibility and advantage** | Referrals, a weekly routine and a 6-week plan |
+| **Target employers** | By sector, from banks and payments firms to crypto, iGaming and the public sector |
+| **Job search resources** | Job boards, recruiters, freelance and project work, and how to search beyond the obvious |
+| **Staying safe** | How to spot recruitment scams and fake interviews, including deepfakes |
+| **Getting started** | Entry-level job titles, certifications, skills, regulation, free resources, and a table showing what each course costs and what it proves |
+| **Interview prep** | A glossary, CV bullet examples, interview questions, sample answers and prompts for practicing with AI |
+| **Cheat sheet** | The whole playbook on one page |
 
-In your own interviews, please be careful about what you share, respect any NDA you signed, and ask the interviewer for an imaginary scenario ("how would you solve this?") instead of describing a real case. Interviewers should respect that too.
+---
 
-## Not for fraudsters
+## What's New in Version 1.3
 
-If you were hoping this teaches you how to commit fraud or get around detection: it won't help you, sorry. It is a job search guide for the people on the defending side. The scenarios are "what would I do if..." answers, not tricks, and there are no real detection rules, thresholds or internal procedures from any company in here. Save your time.
+- Rewritten in a plainer, more personal voice throughout
+- New design: dark pages with the Purrlock Holmes cover, the logo in the top corner of every other page, and the FraudxSec fonts and colors, plus a light version for printing
+- A clickable table of contents and a cheat sheet that fits on one page
+- Added a route into compliance through crypto or fintech customer support
+- Added smaller fintech intermediaries, outsourcing firms, gift card and prepaid companies, and freelance platforms
+- Added languages as a hiring advantage, with merchant onboarding (KYB) job titles
+- Added free learning: Binance Academy and the Archer Protect library, both marked as vendor content
 
-## Not a magic wand
+> [!NOTE]
+> Several of the additions come from reader tips and are marked as such. Check them yourself before relying on them.
 
-This playbook does not guarantee a job. Take what helps, then work out what fits you.
+---
 
-- It's made from my own notes and handbooks, training materials and courses I've taken, and lessons from job hunting and interviews.
-- The notes were merged and tidied up with AI, so it's a partly AI-generated guide.
-- I tried to check every link when I wrote it, but websites move, close and change owners. Double-check every URL and research every company yourself before you apply.
-- Company, course and certification names belong to their owners. Mentioning them is not an endorsement.
-- It's career guidance, not legal, regulatory or compliance advice.
-- I'm not responsible for anything in it or for how you use it.
+## Not for Fraudsters
 
-## Versions and updates
+This is a guide for people who want to work against fraud and financial crime. It is not a guide for committing it.
+
+## Disclaimer and Good Practice
+
+- It cannot guarantee you a job. It is a set of tools and habits that help.
+- I checked the links and details when I wrote it (November 2026). Websites, prices and rules change, so check each one yourself.
+- Company names are examples, not endorsements, and not a ranking.
+- Part of the playbook was drafted with AI from my own notes, then edited and checked by me. Use your own judgment too.
+- It is general career guidance. It is not legal, regulatory or compliance advice.
+- Never claim experience you do not have, and never share confidential information from an employer.
+
+---
+
+## Versions and Updates
 
 | Version | Date | What changed |
-|---|---|---|
-| 1.2 | 14 Nov 2026 | Fraud, AML podcasts added |
-| 1.1 | 14 Nov 2026 | Credit changed to Ari.0.0.1, extra note that the scenarios are imaginary |
+| --- | --- | --- |
+| **1.3** | 17 Dec 2026 | Rewritten and redesigned; new sections on crypto and fintech support routes, freelance work, languages and more free resources |
+| 1.2 | 14 Nov 2026 | Fraud and AML podcasts added |
+| 1.1 | 14 Nov 2026 | Credit changed to Ari.0.0.1; extra note that the scenarios are imaginary |
 | 1.0 | 14 Nov 2026 | First release (not public) |
 
-A new version may follow with new ideas and questions from readers. If something is missing or wrong, or you have a question, open an issue here. I'd also love to hear your story: how you got into this field and what was hard while job hunting.
+---
 
-## Check that your copy is the real one
+## Check That Your Copy Is the Real One
 
-Only download the PDF from this repo or its Releases. If you got it somewhere else, compare its SHA-256 hash with this one:
+| File | SHA-256 |
+| --- | --- |
+| Version 1.3, dark pages | `6bdfe4ed788f318dd4c78277002be0437ec3846f7bd344f815968c25d38d30ff` |
+| Version 1.2 (older copies) | `a9914cbe83236a33834fbf0d267f6c2ac3340ee4fdaf6e428977cd5f90355c88` |
 
-```
-v1.2  a9914cbe83236a33834fbf0d267f6c2ac3340ee4fdaf6e428977cd5f90355c88
-```
+To check your file, run one of these in the folder where you saved it:
 
-Mac: `shasum -a 256 AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.2.pdf`
+- **Mac:** `shasum -a 256 AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.3.pdf`
+- **Linux:** `sha256sum AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.3.pdf`
+- **Windows (PowerShell):** `Get-FileHash AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.3.pdf -Algorithm SHA256`
 
-Linux: `sha256sum AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.2.pdf`
+If the result does not match, download the file again from this page.
 
-Windows (PowerShell): `Get-FileHash AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.2.pdf` (it prints capital letters, which is fine, it's the same hash)
+---
 
 ## License
 
-[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (full text in the `LICENSE` file). You can share it free of charge and unchanged, with credit to Ari.0.0.1. Please don't sell it, use it commercially, remove the credit, or share edited versions or translations without my written permission.
+© 2026 Ari.0.0.1. Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+You may share the playbook free of charge, in full and unchanged, with credit to Ari and a link to this page. You may not sell it, use it commercially, remove the credit, or publish edited or partial copies without my written permission.
 
 ## Connect
 
-- LinkedIn: [my profile](https://www.linkedin.com/in/tina-sosteric/)
+- LinkedIn: [linkedin.com/in/tina-sosteric](https://www.linkedin.com/in/tina-sosteric)
 - GitHub: Ari.0.0.1
-- TryHackMe: https://tryhackme.com/p/Ari.0.0.1
+- TryHackMe: [Ari.0.0.1](https://tryhackme.com/p/Ari.0.0.1)
+
+If you have questions, or think I can help, reach out or connect with me on LinkedIn. I would also like to hear your story: how you see it, and what made job hunting hard. Those stories make the community stronger.
+
+## Files in This Repository
+
+- `AML_CTF_Fraud_Cybercrime_Job_Search_Playbook_v1.3.pdf`: the playbook (dark pages)
+- `README.md`: this page
